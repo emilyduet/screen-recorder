@@ -1,0 +1,56 @@
+螢幕錄影（EmilyDuet）使用條件
+Copyright (c) 2026 EmilyDuet  https://youtube.com/@EmilyDuet
+
+1. 可以免費下載和使用，個人和工作都可以。你錄的內容，權利屬於原本的權利人，EmilyDuet 不主張任何權利。
+2. 可以分享這個專案的網址。請不要重新包裝、販售，或拿掉 EmilyDuet 的名字再發布。
+3. 請合法使用，尊重著作權和他人隱私。使用者要對自己錄製和分享的內容負責。
+4. 本程式照現況提供，不保證沒有錯誤。重要內容請先試錄。
+5. 下面的開源元件照它自己的授權，不受上面第 2 條限制。Microsoft Visual C++ 執行檔的權利屬於 Microsoft。
+
+----------------------------------------------------------------
+ScreenRecorderLib 7.0.1 (local build 7.0.1.1)
+https://github.com/sskodje/ScreenRecorderLib/tree/v7.0.1
+Changes: preserve queued frames, support missing default endpoints, release device IDs,
+close output streams on cancellation and align digital silence with the video clock,
+keep the first frame of a motionless window (EmilyDuet, 2026-12-30).
+
+MIT License
+
+Copyright (c) 2017 Sverre Skodje
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+fifo_map.h
+The code is licensed under the MIT License <http://opensource.org/licenses/MIT>:
+Copyright (c) 2015-2017 Niels Lohmann.
+Permission is hereby granted, free of charge, to any person obtaining a copy of
+this software and associated documentation files (the "Software"), to deal in
+the Software without restriction, including without limitation the rights to
+use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies
+of the Software, and to permit persons to whom the Software is furnished to do
+so, subject to the following conditions:
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
