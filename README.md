@@ -2,7 +2,7 @@
 
 給要錄教學、錄報告、截圖的 Windows 使用者。不用註冊，下載解壓縮就能用。
 
-**[下載 Windows 版（ZIP，約 1 MB）](https://github.com/emilyduet/screen-recorder/releases/latest/download/EmilyDuet-ScreenRecorder-1.3.0-x64.zip)**
+**[下載 Windows 版（ZIP，約 1 MB）](https://github.com/emilyduet/screen-recorder/releases/latest/download/EmilyDuet-ScreenRecorder-x64.zip)**
 
 ![主畫面](img/main.png)
 
@@ -13,6 +13,10 @@
 | 截圖 | 自己框一塊、整個螢幕、只截一個視窗 | PNG、JPG |
 | 錄聲音 | 電腦所有聲音，或只錄你選的那個程式 | M4A |
 | 錄影片 | 自己框一塊、整個螢幕、只錄一個視窗 | MP4 |
+
+截圖會自動存檔，也會**自動複製**。截完到別的視窗（文件、聊天、信件）按 Ctrl + V 就貼上。不想要可以關掉。
+
+![截圖後的畫面](img/shot.png)
 
 ## 怎麼開始
 
@@ -45,7 +49,7 @@
 想核對檔案，這是 ZIP 的 SHA-256：
 
 ```
-71ea2945fa36e611da46be57c2213bed993831e2dc39f36ccb000047b00dff8c
+4018e6f6b832843bc7220383e0582f72890b1ca45ea12b868fe88eeaa4047435
 ```
 
 ## 使用條件
